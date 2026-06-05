@@ -1,0 +1,7 @@
+*.zip
+dist/
+node_modules/
+.vscode/
+.idea/
+*.log
+
