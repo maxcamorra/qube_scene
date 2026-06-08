@@ -27,6 +27,10 @@ This is designed as the first public QubeCode free resource: small, useful, poli
 - `ox_lib` `v3.37.0`
 - Standalone local server
 
+## Cfx.re Release Thread
+
+https://forum.cfx.re/t/free-qubecode-scene-studio-temporary-rp-props-3d-text/5408380
+
 ## Installation
 
 1. Put `qube_scene` into your server resources folder.
